@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Moeun Meta - Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#1b1b1d",
+                      "on-secondary-fixed-variant": "#474647",
+                      "tertiary-container": "#929092",
+                      "primary": "#adc6ff",
+                      "on-error-container": "#ffdad6",
+                      "primary-container": "#4b8eff",
+                      "on-primary": "#002e69",
+                      "on-primary-fixed-variant": "#004493",
+                      "background": "#111317",
+                      "inverse-surface": "#e2e2e7",
+                      "secondary-fixed": "#e5e2e3",
+                      "error": "#ffb4ab",
+                      "error-container": "#93000a",
+                      "surface-bright": "#37393d",
+                      "on-tertiary-fixed-variant": "#474649",
+                      "on-primary-fixed": "#001a41",
+                      "secondary-fixed-dim": "#c8c6c7",
+                      "tertiary-fixed": "#e4e2e4",
+                      "on-secondary-fixed": "#1c1b1c",
+                      "on-tertiary-container": "#2a292c",
+                      "surface-container-high": "#282a2e",
+                      "tertiary": "#c8c6c8",
+                      "on-error": "#690005",
+                      "outline": "#8b90a0",
+                      "tertiary-fixed-dim": "#c8c6c8",
+                      "surface-container-highest": "#333539",
+                      "surface-tint": "#adc6ff",
+                      "surface": "#111317",
+                      "on-surface-variant": "#c1c6d7",
+                      "surface-container-lowest": "#0c0e12",
+                      "on-surface": "#e2e2e7",
+                      "surface-variant": "#333539",
+                      "surface-container-low": "#1a1c1f",
+                      "primary-fixed-dim": "#adc6ff",
+                      "primary-fixed": "#d8e2ff",
+                      "secondary-container": "#4a494a",
+                      "on-secondary-container": "#bab8b9",
+                      "secondary": "#c8c6c7",
+                      "on-background": "#e2e2e7",
+                      "surface-dim": "#111317",
+                      "on-tertiary": "#303032",
+                      "inverse-on-surface": "#2e3034",
+                      "on-primary-container": "#00285c",
+                      "outline-variant": "#414755",
+                      "inverse-primary": "#005bc1",
+                      "surface-container": "#1e2023",
+                      "on-secondary": "#313031"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "margin-mobile": "20px",
+                      "section-padding": "120px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-code": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-code": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      }
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .grid-bg {
+            background-image: radial-gradient(var(--tw-colors-outline-variant) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col relative grid-bg">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 dark:bg-background/80 backdrop-blur-xl border-b border-outline-variant hidden md:block">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-16">
+<div class="flex items-center gap-base">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional, high-contrast black and white avatar portrait of a modern web developer. The subject is well-lit with dramatic edge lighting, set against a dark tech-inspired background. The image exudes confidence, technical mastery, and a corporate modern aesthetic suitable for a premium portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4N9vcUs9ZUNYxcse7XU0O4Gx28XYee1OfWwyFPvU8lA46CxmtdPhTY2hVexmQEXC8K2z0zJfLlClABhvCwGixdfGtzHWyFMDOwUAI_lu02d8RhBmaWvZBZg2QZ-jFYthmsuXmIJTtj8pxuuC5-6_Zw4axAUj8fpQmcJDDrUhlYjNobzGIWsRgU7vRLZdIabyjlyp6353MQfK3XV_lhGObJC5xf2RSrB_kMvWxjZKUe4zGAVLzYYOH"/>
+<span class="font-headline-md text-headline-md text-primary tracking-tight">Moeun Meta</span>
+</div>
+<nav class="flex gap-gutter">
+<a class="font-label-caps text-label-caps text-primary font-bold hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+                    Home
+                </a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">code</span>
+                    Projects
+                </a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+                    Resume
+                </a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">mail</span>
+                    Contact
+                </a>
+</nav>
+<div class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 flex items-center">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 md:pt-32 pb-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full flex flex-col gap-section-padding z-10">
+<!-- Hero Section (Bento style) -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Main Intro -->
+<div class="col-span-1 md:col-span-8 bg-surface-container-low rounded-xl border border-outline-variant p-gutter flex flex-col justify-center relative overflow-hidden group hover:border-primary/50 transition-colors duration-300 min-h-[400px]">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<div class="flex items-center gap-3 mb-6">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="font-label-code text-label-code text-on-surface-variant">Available for projects</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-lg md:text-display-lg text-on-background mb-4">
+                    Architecting <span class="text-primary">Digital</span> Experiences.
+                </h1>
+<p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant max-w-2xl mb-8">
+                    I'm Moeun Meta, a web developer and tech enthusiast. I build scalable, high-performance web applications with a focus on clean code and exceptional user interfaces.
+                </p>
+<div class="flex flex-wrap gap-4 mt-auto">
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded hover:bg-primary-container transition-colors duration-200">
+                        View Work
+                    </button>
+<button class="bg-transparent border border-outline-variant text-on-background font-label-caps text-label-caps px-6 py-3 rounded hover:bg-surface-container-high transition-colors duration-200">
+                        Contact Me
+                    </button>
+</div>
+</div>
+<!-- Profile Image -->
+<div class="col-span-1 md:col-span-4 bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden group relative min-h-[400px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale hover:grayscale-0" data-alt="A striking, moody portrait of a software engineer at a sleek, minimalist desk setup. The lighting is cinematic, utilizing deep shadows and vibrant electric blue rim light to emphasize technical proficiency and a modern corporate aesthetic. The overall mood is intense, focused, and ambitious, capturing the essence of an innovative web developer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8flBH9rc8aBW0JGX5XHaFsG1d5dP9P8dK4eXzL3rTljNhYXFnrQ9c5oARBX6IpTxDRDiyJtItH8JSg_iaUwN3TIaMGuzFjNHlr2OQVtVSqBO3wz-NpHyGCSp1_jO0CbsRvUJ_HTefYFL571D-Suk2YMicZMxUHvVaqWvjD-3FuYBaDHxMuDYDOXRmD5nNamJHWihjk6HntjVYRpeVbtSypBxDq-1E7XHe0IfQHt4hvCPxnfffqqXF"/>
+<div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-background via-background/80 to-transparent">
+<div class="font-label-code text-label-code text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">terminal</span>
+                        Developer
+                     </div>
+</div>
+</div>
+</section>
+<!-- Skills & Focus Bento -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Skills -->
+<div class="col-span-1 md:col-span-7 bg-surface-container-low rounded-xl border border-outline-variant p-gutter">
+<h2 class="font-headline-md text-headline-md text-on-background mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">code_blocks</span>
+                    Technical Arsenal
+                </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Tools and technologies I use to bring ideas to life.</p>
+<div class="flex flex-wrap gap-3">
+<span class="bg-surface-container-highest text-on-surface font-label-caps text-label-caps px-4 py-2 rounded border border-outline-variant/50 hover:border-primary hover:text-primary transition-colors cursor-default">HTML</span>
+<span class="bg-surface-container-highest text-on-surface font-label-caps text-label-caps px-4 py-2 rounded border border-outline-variant/50 hover:border-primary hover:text-primary transition-colors cursor-default">CSS</span>
+<span class="bg-surface-container-highest text-on-surface font-label-caps text-label-caps px-4 py-2 rounded border border-outline-variant/50 hover:border-primary hover:text-primary transition-colors cursor-default">JavaScript</span>
+<span class="bg-surface-container-highest text-on-surface font-label-caps text-label-caps px-4 py-2 rounded border border-outline-variant/50 hover:border-primary hover:text-primary transition-colors cursor-default">Tailwind CSS</span>
+<span class="bg-surface-container-highest text-on-surface font-label-caps text-label-caps px-4 py-2 rounded border border-outline-variant/50 hover:border-primary hover:text-primary transition-colors cursor-default">C++</span>
+<span class="bg-surface-container-highest text-on-surface font-label-caps text-label-caps px-4 py-2 rounded border border-outline-variant/50 hover:border-primary hover:text-primary transition-colors cursor-default">Java</span>
+</div>
+</div>
+<!-- Current Focus -->
+<div class="col-span-1 md:col-span-5 bg-surface-container-low rounded-xl border border-outline-variant p-gutter relative overflow-hidden group">
+<div class="absolute -right-10 -top-10 text-outline-variant/10 group-hover:text-primary/10 transition-colors duration-500 pointer-events-none">
+<span class="material-symbols-outlined" style="font-size: 200px;">radar</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-background mb-6 flex items-center gap-3 relative z-10">
+<span class="material-symbols-outlined text-primary">center_focus_strong</span>
+                    Current Focus
+                </h2>
+<div class="bg-background rounded-lg border border-outline-variant p-6 relative z-10 h-full max-h-[200px]">
+<div class="flex items-start justify-between mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">BIU2</h3>
+<span class="material-symbols-outlined text-on-surface-variant">rocket_launch</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                        Currently dedicating significant effort and resources to developing and expanding the BIU2 ecosystem. Exploring new architectural patterns and optimization strategies.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding border-t border-outline-variant bg-background dark:bg-background z-10">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile max-w-container-max mx-auto gap-base">
+<span class="font-body-md text-body-md text-on-surface-variant">© 2024 Moeun Meta. Built with precision.</span>
+<div class="flex gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">GitHub</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Source Code</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 pb-safe border-t border-outline-variant bg-surface-container/90 dark:bg-surface-container/90 backdrop-blur-md md:hidden">
+<div class="flex justify-around items-center h-16 w-full px-4">
+<a class="flex flex-col items-center justify-center text-primary font-label-caps text-label-caps hover:text-primary transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+                Home
+            </a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined">code</span>
+                Projects
+            </a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+                Resume
+            </a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined">mail</span>
+                Contact
+            </a>
+</div>
+</nav>
+</body></html>
+
+<!-- Home - Moeun Meta -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - Moeun Meta</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#1b1b1d",
+                      "on-secondary-fixed-variant": "#474647",
+                      "tertiary-container": "#929092",
+                      "primary": "#adc6ff",
+                      "on-error-container": "#ffdad6",
+                      "primary-container": "#4b8eff",
+                      "on-primary": "#002e69",
+                      "on-primary-fixed-variant": "#004493",
+                      "background": "#111317",
+                      "inverse-surface": "#e2e2e7",
+                      "secondary-fixed": "#e5e2e3",
+                      "error": "#ffb4ab",
+                      "error-container": "#93000a",
+                      "surface-bright": "#37393d",
+                      "on-tertiary-fixed-variant": "#474649",
+                      "on-primary-fixed": "#001a41",
+                      "secondary-fixed-dim": "#c8c6c7",
+                      "tertiary-fixed": "#e4e2e4",
+                      "on-secondary-fixed": "#1c1b1c",
+                      "on-tertiary-container": "#2a292c",
+                      "surface-container-high": "#282a2e",
+                      "tertiary": "#c8c6c8",
+                      "on-error": "#690005",
+                      "outline": "#8b90a0",
+                      "tertiary-fixed-dim": "#c8c6c8",
+                      "surface-container-highest": "#333539",
+                      "surface-tint": "#adc6ff",
+                      "surface": "#111317",
+                      "on-surface-variant": "#c1c6d7",
+                      "surface-container-lowest": "#0c0e12",
+                      "on-surface": "#e2e2e7",
+                      "surface-variant": "#333539",
+                      "surface-container-low": "#1a1c1f",
+                      "primary-fixed-dim": "#adc6ff",
+                      "primary-fixed": "#d8e2ff",
+                      "secondary-container": "#4a494a",
+                      "on-secondary-container": "#bab8b9",
+                      "secondary": "#c8c6c7",
+                      "on-background": "#e2e2e7",
+                      "surface-dim": "#111317",
+                      "on-tertiary": "#303032",
+                      "inverse-on-surface": "#2e3034",
+                      "on-primary-container": "#00285c",
+                      "outline-variant": "#414755",
+                      "inverse-primary": "#005bc1",
+                      "surface-container": "#1e2023",
+                      "on-secondary": "#313031"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "margin-mobile": "20px",
+                      "section-padding": "120px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-code": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-code": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111317; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333539; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #414755; 
+        }
+        
+        /* Grid pattern background */
+        .bg-grid-pattern {
+            background-image: linear-gradient(to right, rgba(139, 144, 160, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(139, 144, 160, 0.05) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+
+        /* Subtle glowing border animation */
+        .glow-border {
+            position: relative;
+        }
+        .glow-border::before {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            border-radius: inherit;
+            padding: 1px;
+            background: linear-gradient(45deg, transparent, rgba(173, 198, 255, 0.3), transparent);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            opacity: 0;
+        }
+        .glow-border:hover::before, .glow-border:focus-within::before {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col relative bg-grid-pattern overflow-x-hidden">
+<!-- TopAppBar (Hidden on MD for bottom nav, shown on Web) -->
+<header class="hidden md:flex fixed top-0 w-full z-50 bg-background/80 dark:bg-background/80 backdrop-blur-xl border-b border-outline-variant flat no shadows">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-16 w-full">
+<div class="flex items-center gap-base">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant flex-shrink-0">
+<img alt="Profile picture of Moeun Meta" class="w-full h-full object-cover" data-alt="A small, professional headshot avatar of a male software developer in a modern studio setting with dramatic side lighting. Dark background, minimalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm8E5mPvplizqK0SUx91XRoqULIkmqwesmsTGSkeNOwXtdA6bZbPaYbvVAYMdvwhGdzFX3yAAYHzK35OgrVyUxipd32HMPRTOpFRILgCoIKIA7trnzZDGwej36dABaIAEYUuZ74F1B_pSb0g-XbmnccaL8rPhcJncNancN9lBQbupYGUbAWtwI3aUJdBGzjJuRA7XW3I8JWm2fhh1CmdTnpgKkiLdZfG2RbVbPIzIqM6SLL6NGZKPx"/>
+</div>
+<span class="font-headline-md text-headline-md text-primary tracking-tight">Moeun Meta</span>
+</div>
+<nav class="flex gap-gutter items-center">
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70" href="#">Home</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70" href="#">Projects</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70" href="#">Resume</a>
+<a class="text-primary font-bold font-label-caps text-label-caps hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70" href="#">Contact</a>
+</nav>
+<span class="material-symbols-outlined text-on-surface-variant">terminal</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 md:pt-32 pb-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full relative z-10 flex flex-col md:flex-row gap-section-padding items-start">
+<!-- Left Column: Header & Socials -->
+<div class="w-full md:w-5/12 flex flex-col gap-gutter">
+<div>
+<p class="font-label-code text-label-code text-primary mb-base">System.out.println("Hello");</p>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-background mb-base">Let's Build Something.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                    Open for new opportunities, technical discussions, or collaboration on ambitious projects. Drop a message below and I'll route it to my primary node.
+                </p>
+</div>
+<div class="flex flex-col gap-base mt-8">
+<a class="group flex items-center gap-base p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:border-primary transition-colors w-full max-w-xs glow-border" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">code</span>
+<span class="font-label-code text-label-code text-on-surface group-hover:text-primary transition-colors">GitHub</span>
+<span class="material-symbols-outlined ml-auto text-outline group-hover:text-primary transition-colors text-sm">arrow_outward</span>
+</a>
+<a class="group flex items-center gap-base p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:border-primary transition-colors w-full max-w-xs glow-border" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">work</span>
+<span class="font-label-code text-label-code text-on-surface group-hover:text-primary transition-colors">LinkedIn</span>
+<span class="material-symbols-outlined ml-auto text-outline group-hover:text-primary transition-colors text-sm">arrow_outward</span>
+</a>
+<a class="group flex items-center gap-base p-4 rounded-lg bg-surface-container-low border border-outline-variant hover:border-primary transition-colors w-full max-w-xs glow-border" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">photo_camera</span>
+<span class="font-label-code text-label-code text-on-surface group-hover:text-primary transition-colors">Instagram</span>
+<span class="material-symbols-outlined ml-auto text-outline group-hover:text-primary transition-colors text-sm">arrow_outward</span>
+</a>
+</div>
+<div class="mt-8 flex items-center gap-base">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Available for projects</span>
+</div>
+</div>
+<!-- Right Column: Form Grid -->
+<div class="w-full md:w-7/12 bg-surface-container/50 backdrop-blur-md p-8 md:p-12 rounded-xl border border-outline-variant relative">
+<div class="absolute top-0 right-0 p-4 opacity-20 pointer-events-none">
+<span class="material-symbols-outlined text-6xl text-primary">mail</span>
+</div>
+<form class="flex flex-col gap-8 relative z-10" onsubmit="event.preventDefault();">
+<div class="flex flex-col md:flex-row gap-8">
+<div class="flex-1 group relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-2 font-body-md text-body-md text-on-surface focus:ring-0 focus:border-primary transition-colors peer" id="name" placeholder=" " required="" type="text"/>
+<label class="absolute left-0 top-2 font-label-code text-label-code text-on-surface-variant transition-all peer-focus:-top-5 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-5 peer-[:not(:placeholder-shown)]:text-xs" for="name">Name_</label>
+</div>
+<div class="flex-1 group relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-2 font-body-md text-body-md text-on-surface focus:ring-0 focus:border-primary transition-colors peer" id="email" placeholder=" " required="" type="email"/>
+<label class="absolute left-0 top-2 font-label-code text-label-code text-on-surface-variant transition-all peer-focus:-top-5 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-5 peer-[:not(:placeholder-shown)]:text-xs" for="email">Email_</label>
+</div>
+</div>
+<div class="group relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-2 font-body-md text-body-md text-on-surface focus:ring-0 focus:border-primary transition-colors peer" id="subject" placeholder=" " type="text"/>
+<label class="absolute left-0 top-2 font-label-code text-label-code text-on-surface-variant transition-all peer-focus:-top-5 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-5 peer-[:not(:placeholder-shown)]:text-xs" for="subject">Subject_</label>
+</div>
+<div class="group relative mt-4">
+<textarea class="w-full bg-transparent border border-outline-variant rounded-lg p-4 font-body-md text-body-md text-on-surface focus:ring-1 focus:ring-primary focus:border-primary transition-colors peer resize-none" id="message" placeholder=" " required="" rows="5"></textarea>
+<label class="absolute left-4 top-4 font-label-code text-label-code text-on-surface-variant transition-all peer-focus:-top-3 peer-focus:left-2 peer-focus:bg-surface-container peer-focus:px-2 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-3 peer-[:not(:placeholder-shown)]:left-2 peer-[:not(:placeholder-shown)]:bg-surface-container peer-[:not(:placeholder-shown)]:px-2 peer-[:not(:placeholder-shown)]:text-xs" for="message">MessagePayload_</label>
+</div>
+<button class="self-end bg-primary hover:bg-primary-container text-on-primary font-label-caps text-label-caps px-8 py-4 rounded-DEFAULT transition-all duration-300 flex items-center gap-2 active:scale-95 shadow-[0_0_15px_rgba(173,198,255,0.2)] hover:shadow-[0_0_25px_rgba(173,198,255,0.4)]" type="submit">
+<span class="material-symbols-outlined text-sm">send</span>
+                    INITIATE_TRANSMISSION
+                </button>
+</form>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 pb-safe bg-surface-container/90 dark:bg-surface-container/90 backdrop-blur-md border-t border-outline-variant flat no shadows flex justify-around items-center h-16 px-4">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-caps text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1">code</span>
+<span class="font-label-caps text-[10px]">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1">history_edu</span>
+<span class="font-label-caps text-[10px]">Resume</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary hover:text-primary transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">mail</span>
+<span class="font-label-caps text-[10px]">Contact</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-8 border-t border-outline-variant bg-background dark:bg-background flat no shadows mt-auto pb-24 md:pb-8">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-base">
+<span class="font-label-caps text-label-caps text-on-surface-variant">© 2024 Moeun Meta. Built with precision.</span>
+<div class="flex gap-gutter">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">GitHub</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Source Code</a>
+</div>
+</div>
+</footer>
+</body></html>
+
+<!-- Contact - Moeun Meta -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Moeun Meta - Resume &amp; Experience</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#1b1b1d",
+                      "on-secondary-fixed-variant": "#474647",
+                      "tertiary-container": "#929092",
+                      "primary": "#adc6ff",
+                      "on-error-container": "#ffdad6",
+                      "primary-container": "#4b8eff",
+                      "on-primary": "#002e69",
+                      "on-primary-fixed-variant": "#004493",
+                      "background": "#111317",
+                      "inverse-surface": "#e2e2e7",
+                      "secondary-fixed": "#e5e2e3",
+                      "error": "#ffb4ab",
+                      "error-container": "#93000a",
+                      "surface-bright": "#37393d",
+                      "on-tertiary-fixed-variant": "#474649",
+                      "on-primary-fixed": "#001a41",
+                      "secondary-fixed-dim": "#c8c6c7",
+                      "tertiary-fixed": "#e4e2e4",
+                      "on-secondary-fixed": "#1c1b1c",
+                      "on-tertiary-container": "#2a292c",
+                      "surface-container-high": "#282a2e",
+                      "tertiary": "#c8c6c8",
+                      "on-error": "#690005",
+                      "outline": "#8b90a0",
+                      "tertiary-fixed-dim": "#c8c6c8",
+                      "surface-container-highest": "#333539",
+                      "surface-tint": "#adc6ff",
+                      "surface": "#111317",
+                      "on-surface-variant": "#c1c6d7",
+                      "surface-container-lowest": "#0c0e12",
+                      "on-surface": "#e2e2e7",
+                      "surface-variant": "#333539",
+                      "surface-container-low": "#1a1c1f",
+                      "primary-fixed-dim": "#adc6ff",
+                      "primary-fixed": "#d8e2ff",
+                      "secondary-container": "#4a494a",
+                      "on-secondary-container": "#bab8b9",
+                      "secondary": "#c8c6c7",
+                      "on-background": "#e2e2e7",
+                      "surface-dim": "#111317",
+                      "on-tertiary": "#303032",
+                      "inverse-on-surface": "#2e3034",
+                      "on-primary-container": "#00285c",
+                      "outline-variant": "#414755",
+                      "inverse-primary": "#005bc1",
+                      "surface-container": "#1e2023",
+                      "on-secondary": "#313031"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "margin-mobile": "20px",
+                      "section-padding": "120px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-code": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-code": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        
+        /* IDE Grid Pattern */
+        .ide-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(139, 144, 160, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(139, 144, 160, 0.05) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="ide-grid min-h-screen flex flex-col font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 dark:bg-background/80 backdrop-blur-xl border-b border-outline-variant flat no shadows hidden md:flex">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-16 w-full">
+<div class="flex items-center gap-4">
+<img alt="Profile picture of Moeun Meta" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-alt="A small, professional headshot of a young male web developer in a minimalist dark studio setting. Clean, sharp lighting highlighting technical proficiency. High contrast, dark mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxfbgW2ZFKWoCWK8SXFaEOHTvWgkeybyHYYJVMjvMbZLDJYiadMBieJxIywHaj5jwq5lxjPvSmrcoby1hdIKsWiu3sAKuOWKPcpt60vS4msBNy_fXLlJHgzIYZIMb3m-i8Psr5pon0mr9Rhxs38h6H3fKp04VzC1YnNKVLI_IwFJd-svV7yOQLy5n73k-wi9yETxEXH5LphHlloGfAYPVau4DDiszaDIg13HlyL0-ZsGW_8i0vpKRA"/>
+<span class="font-headline-md text-headline-md text-primary tracking-tight">Moeun Meta</span>
+</div>
+<nav class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 font-label-caps text-label-caps" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 font-label-caps text-label-caps" href="#">Projects</a>
+<a class="text-primary font-bold hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 font-label-caps text-label-caps" href="#">Resume</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 font-label-caps text-label-caps" href="#">Contact</a>
+</nav>
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 md:pt-32 pb-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full">
+<!-- Page Header -->
+<div class="mb-section-padding">
+<h1 class="font-display-lg text-display-lg text-on-background mb-4">Experience &amp; Skills</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">A technical journey documented through education, core competencies, and multidisciplinary interests.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+<!-- Left Column: Timeline (Education & Experience) -->
+<div class="lg:col-span-7 flex flex-col gap-12">
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-3xl">school</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-background">Education</h2>
+</div>
+<div class="relative pl-8 border-l border-outline-variant ml-4 flex flex-col gap-12">
+<!-- Timeline Item -->
+<div class="relative">
+<div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-surface-container border-2 border-primary"></div>
+<div class="flex flex-col gap-2">
+<span class="font-label-code text-label-code text-primary">2021 - Present</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Bachelor of Science in Information Technology</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Build Bright University (BIU2)</p>
+<p class="text-on-surface mt-2">Focusing on web development, software engineering principles, and database architecture. Consistently maintaining high academic standing while pursuing independent technical projects.</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-3xl">work</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-background">Technical Journey</h2>
+</div>
+<div class="relative pl-8 border-l border-outline-variant ml-4 flex flex-col gap-12">
+<!-- Timeline Item -->
+<div class="relative group">
+<div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-background border-2 border-outline-variant group-hover:border-primary transition-colors"></div>
+<div class="flex flex-col gap-2 p-6 bg-surface-container-low border border-outline-variant rounded-xl hover:border-outline transition-colors">
+<span class="font-label-code text-label-code text-on-surface-variant">Ongoing</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Independent Developer</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Freelance &amp; Personal Projects</p>
+<ul class="list-none flex flex-col gap-3 mt-4 text-on-surface">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-1" style="font-variation-settings: 'FILL' 1;">arrow_right</span>
+<span>Developing responsive, high-performance web applications using modern Javascript frameworks.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-1" style="font-variation-settings: 'FILL' 1;">arrow_right</span>
+<span>Implementing rigorous UI/UX design principles to ensure accessible and intuitive user interfaces.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Skills & Interests (Bento Style) -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<!-- Technical Skills -->
+<div class="bg-surface-container/50 border border-outline-variant rounded-xl p-8 hover:border-outline transition-colors">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">code_blocks</span>
+<h2 class="font-headline-md text-headline-md text-on-background">Technical Skills</h2>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-label-code text-label-code text-on-surface">JavaScript (ES6+)</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-label-code text-label-code text-on-surface">React.js</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-label-code text-label-code text-on-surface">HTML5 / CSS3</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-label-code text-label-code text-on-surface">Tailwind CSS</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-label-code text-label-code text-on-surface">Node.js</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-label-code text-label-code text-on-surface">Git / GitHub</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-label-code text-label-code text-on-surface">Figma (UI/UX)</span>
+</div>
+</div>
+<!-- Creative Interests -->
+<div class="bg-surface-container/50 border border-outline-variant rounded-xl p-8 hover:border-outline transition-colors relative overflow-hidden group">
+<!-- Decorative subtle gradient -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">palette</span>
+<h2 class="font-headline-md text-headline-md text-on-background">Creative Interests</h2>
+</div>
+<div class="flex flex-col gap-6">
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface-variant mb-2">Graphic Design</h4>
+<p class="text-on-surface">Applying visual communication principles to digital mediums. Exploring typography, layout structure, and brand identity design.</p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface-variant mb-2">Content Creation</h4>
+<p class="text-on-surface">Developing technical content and tutorials to share knowledge with the developer community.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Personal Interests -->
+<div class="bg-surface-container/50 border border-outline-variant rounded-xl p-8 hover:border-outline transition-colors">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">sports_soccer</span>
+<h2 class="font-headline-md text-headline-md text-on-background">Personal Interests</h2>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface-variant mb-2">Football Analysis</h4>
+<p class="text-on-surface">Deeply interested in tactical analysis, statistical performance metrics, and the strategic evolution of modern football.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding border-t border-outline-variant flat no shadows bg-background dark:bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile max-w-container-max mx-auto gap-base">
+<span class="font-body-md text-body-md text-on-surface-variant">© 2024 Moeun Meta. Built with precision.</span>
+<div class="flex gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">GitHub</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Source Code</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 pb-safe border-t border-outline-variant flat no shadows bg-surface-container/90 dark:bg-surface-container/90 backdrop-blur-md md:hidden">
+<div class="flex justify-around items-center h-16 w-full px-4">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95 transition-transform group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">home</span>
+<span class="font-label-caps text-label-caps mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95 transition-transform group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">code</span>
+<span class="font-label-caps text-label-caps mt-1">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary hover:text-primary transition-all active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<span class="font-label-caps text-label-caps mt-1">Resume</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95 transition-transform group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">mail</span>
+<span class="font-label-caps text-label-caps mt-1">Contact</span>
+</a>
+</div>
+</nav>
+</body></html>
+
+<!-- Resume - Moeun Meta -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects - Moeun Meta</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#1b1b1d",
+                      "on-secondary-fixed-variant": "#474647",
+                      "tertiary-container": "#929092",
+                      "primary": "#adc6ff",
+                      "on-error-container": "#ffdad6",
+                      "primary-container": "#4b8eff",
+                      "on-primary": "#002e69",
+                      "on-primary-fixed-variant": "#004493",
+                      "background": "#111317",
+                      "inverse-surface": "#e2e2e7",
+                      "secondary-fixed": "#e5e2e3",
+                      "error": "#ffb4ab",
+                      "error-container": "#93000a",
+                      "surface-bright": "#37393d",
+                      "on-tertiary-fixed-variant": "#474649",
+                      "on-primary-fixed": "#001a41",
+                      "secondary-fixed-dim": "#c8c6c7",
+                      "tertiary-fixed": "#e4e2e4",
+                      "on-secondary-fixed": "#1c1b1c",
+                      "on-tertiary-container": "#2a292c",
+                      "surface-container-high": "#282a2e",
+                      "tertiary": "#c8c6c8",
+                      "on-error": "#690005",
+                      "outline": "#8b90a0",
+                      "tertiary-fixed-dim": "#c8c6c8",
+                      "surface-container-highest": "#333539",
+                      "surface-tint": "#adc6ff",
+                      "surface": "#111317",
+                      "on-surface-variant": "#c1c6d7",
+                      "surface-container-lowest": "#0c0e12",
+                      "on-surface": "#e2e2e7",
+                      "surface-variant": "#333539",
+                      "surface-container-low": "#1a1c1f",
+                      "primary-fixed-dim": "#adc6ff",
+                      "primary-fixed": "#d8e2ff",
+                      "secondary-container": "#4a494a",
+                      "on-secondary-container": "#bab8b9",
+                      "secondary": "#c8c6c7",
+                      "on-background": "#e2e2e7",
+                      "surface-dim": "#111317",
+                      "on-tertiary": "#303032",
+                      "inverse-on-surface": "#2e3034",
+                      "on-primary-container": "#00285c",
+                      "outline-variant": "#414755",
+                      "inverse-primary": "#005bc1",
+                      "surface-container": "#1e2023",
+                      "on-secondary": "#313031"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "margin-mobile": "20px",
+                      "section-padding": "120px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-code": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-code": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .grid-pattern {
+            background-image: 
+                linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(173, 198, 255, 0.15);
+            border-color: #adc6ff;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-background/80 dark:bg-background/80 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-16">
+<div class="flex items-center gap-4">
+<img class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-alt="A striking profile avatar portrait of a modern web developer in a dimly lit studio setup with subtle neon blue edge lighting against a dark minimal background. High quality digital art style, professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLWmKrVcx3ezK48VC_7NYolHlfCc1b_xUDBW1kcWo_i5rjVRIhe8Lzz3uVEnQLgdaB0flXHrj-0eg25NkmjVXCmrPhA1q8QTa4id9Xoyvy3RT8TE5A0DHR67Xmm6U0Tf69g4if4bEebkIvVlcdtAhH4gt4EoW3y3Llurv4MVbGbj3tExPVObU26gP8XkgZlEwWz2bxZjIHCXKg6FAQBcYzfO4mJMuGZOM8ngRsEF5h-eDtYD9y18fI"/>
+<span class="font-headline-md text-headline-md text-primary tracking-tight">Moeun Meta</span>
+</div>
+<!-- Desktop Nav (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-200" href="#">Home</a>
+<a class="text-primary font-bold font-label-caps text-label-caps hover:text-primary transition-colors duration-200" href="#">Projects</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-200" href="#">Resume</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-200" href="#">Contact</a>
+</nav>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors duration-200" data-icon="terminal">terminal</span>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-24 pb-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full relative">
+<div class="absolute inset-0 grid-pattern opacity-50 pointer-events-none -z-10"></div>
+<!-- Header Section -->
+<section class="mb-section-padding max-w-3xl">
+<h1 class="font-display-lg text-display-lg text-on-background mb-base">Featured Projects</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">A curated selection of web development work and digital design experiments, focusing on high-performance architectures and engaging user interfaces.</p>
+</section>
+<!-- Project Grid -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-padding">
+<!-- Project 1 (Large) -->
+<article class="col-span-1 md:col-span-8 bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden group glow-hover transition-all duration-300 flex flex-col cursor-pointer">
+<div class="relative h-64 md:h-80 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="A sleek, modern e-commerce dashboard interface displayed on an angled monitor in a dark, moody studio environment. Electric blue accents and sharp geometric data visualizations. Technical, high-end corporate modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB29I6WyfCciTZIOaLMYaG0XfPxAnRCgjLl_okXI6WXmW59IMWnEfsi1VS2uVxVv6WWgDkiRsSoARwNJdGpkCmpM5I2tlCzZb3_FOlaSumVZ7ty4bqMK63L0LuIg-GzH7_BZzDfb40jGK_7NBADvU1qF_gd-YfSkxyI3xJgT1wQOeKHiOYNC9xETo9c3O8CMsiaZ0By39LsSdnky5uyqaQOoCrciYOwlWr4Fo7bCgWgtubQbqAx0clH"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">E-commerce Platform</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">A scalable, headless e-commerce solution built for high-volume transactions with a focus on seamless checkout flows and real-time inventory synchronization.</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">React</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">Tailwind CSS</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">Node.js</span>
+</div>
+</div>
+</article>
+<!-- Project 2 (Small) -->
+<article class="col-span-1 md:col-span-4 bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden group glow-hover transition-all duration-300 flex flex-col cursor-pointer">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="A minimalist portfolio website design shown on a mobile device floating in a dark void. Sharp typography, deep blacks, and subtle wireframe grid backgrounds. Professional, clean, technical style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNIjwKcvU8h6YOcMpy3nMpK4gr9LE02Xu4JlrSTR7GbphC_4F23MGo-AI5A5_ANRzKgtuxcOwaAX4koj01s18gSeODtOHLkZn-GU2y-0jisLZnLUVTNy_eyjWJfdpUcwONcV2Ti8p863kVGt9khkClhJ5wMtF6N6GriqsXQonuzWZBfCL1I0f7OLRdSaW1k9-uYsIDhdrcgSDSO_KjMmNQrY4597P4EdTC1068yBL_AQkPqGR1WcCN"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Portfolio Architecture</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">A high-performance personal portfolio template designed for developers, featuring automated CI/CD deployment.</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">Next.js</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">Vercel</span>
+</div>
+</div>
+</article>
+<!-- Project 3 (Medium) -->
+<article class="col-span-1 md:col-span-6 bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden group glow-hover transition-all duration-300 flex flex-col cursor-pointer">
+<div class="p-6 flex flex-col h-full justify-between">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="data_object">data_object</span>
+<h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">API Gateway Service</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">A robust microservices gateway handling authentication, rate limiting, and request routing for enterprise applications.</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">Go</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">Docker</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">Redis</span>
+</div>
+</div>
+</article>
+<!-- Project 4 (Medium) -->
+<article class="col-span-1 md:col-span-6 bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden group glow-hover transition-all duration-300 flex flex-col cursor-pointer">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Abstract 3D data visualization glowing with electric blue and subtle purple hues against a pitch black background. Represents complex data streams and analytics. Minimalist corporate tech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATGD0txDG_PrzfiulWDWumo5wtBXhhrOMDiuUp8OApq2RO03BpsNo0BfNuwxkgxwEvVTBYYSxOn8mj46VH3cEHaWYr3OMX08hoo_QXkZOxR0H_gdMrRUTr9T-14Ploo6ub_KlXBzgMP5qP-rFmi_4ReyxofXNa_pwWtb4Rufd0AWsXtVf7qm6YSp87aFBblScUqjoEeGsLn93U4J-9VJcdwJ2ZVXeZdUSQUXFQPdrOMB-CTxsUyVW7"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Analytics Dashboard</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Real-time data visualization platform processing thousands of events per second with interactive charts.</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">Vue.js</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-DEFAULT font-label-code text-label-code text-primary">D3.js</span>
+</div>
+</div>
+</article>
+</section>
+<!-- Tech & Business Ventures Section -->
+<section class="mb-section-padding">
+<div class="flex items-center gap-4 mb-8">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Tech &amp; Business Ventures</h2>
+<div class="h-px bg-outline-variant flex-grow"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-8 hover:border-primary/50 transition-colors duration-300">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="sports_esports">sports_esports</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Gaming Products</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Exploring the intersection of web technologies and interactive gaming experiences, focusing on low-latency multiplayer architectures and digital asset management systems.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-8 hover:border-primary/50 transition-colors duration-300">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="cloud_sync">cloud_sync</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Digital Services</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Developing SaaS solutions aimed at optimizing developer workflows and automating deployment pipelines for modern frontend architectures.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface-container/90 dark:bg-surface-container/90 backdrop-blur-md fixed bottom-0 w-full z-50 pb-safe border-t border-outline-variant">
+<div class="flex justify-around items-center h-16 w-full px-4">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-caps text-label-caps">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary hover:text-primary transition-all active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="code" style="font-variation-settings: 'FILL' 1;">code</span>
+<span class="font-label-caps text-label-caps">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history_edu">history_edu</span>
+<span class="font-label-caps text-label-caps">Resume</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="mail">mail</span>
+<span class="font-label-caps text-label-caps">Contact</span>
+</a>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-background dark:bg-background w-full py-section-padding border-t border-outline-variant mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile max-w-container-max mx-auto gap-base">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Moeun Meta. Built with precision.</p>
+<div class="flex gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">GitHub</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Source Code</a>
+</div>
+</div>
+</footer>
+</body></html>
